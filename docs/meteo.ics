@@ -9,155 +9,155 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:meteo-milano-20261128@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:🌫️ 9°/4° · pioggia 0%
 DESCRIPTION:Nebbia\nMassima: 9°C\nMinima: 4°C\nRischio pioggia: 0%\nPreci
- pitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 09:58 UT
+ pitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 18:07 UT
  C
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261129@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:🌫️ 7°/0° · pioggia 0%
-DESCRIPTION:Nebbia\nMassima: 7°C\nMinima: 0°C\nRischio pioggia: 0%\nPreci
- pitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 09:58 UT
+SUMMARY:🌫️ 8°/1° · pioggia 0%
+DESCRIPTION:Nebbia\nMassima: 8°C\nMinima: 1°C\nRischio pioggia: 0%\nPreci
+ pitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 18:07 UT
  C
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261130@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
-SUMMARY:☁️ 7°/1° · pioggia 3%
-DESCRIPTION:Coperto\nMassima: 7°C\nMinima: 1°C\nRischio pioggia: 3%\nPrec
- ipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 09:58 U
+SUMMARY:☁️ 8°/2° · pioggia 3%
+DESCRIPTION:Coperto\nMassima: 8°C\nMinima: 2°C\nRischio pioggia: 3%\nPrec
+ ipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 18:07 U
  TC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261201@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:🌤️ 7°/0° · pioggia 0%
-DESCRIPTION:Prevalentemente sereno\nMassima: 7°C\nMinima: 0°C\nRischio pi
- oggia: 0%\nPrecipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornat
- o 28/11 09:58 UTC
+SUMMARY:⛅ 7°/0° · pioggia 0%
+DESCRIPTION:Parzialmente nuvoloso\nMassima: 7°C\nMinima: 0°C\nRischio pio
+ ggia: 0%\nPrecipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato
+  28/11 18:07 UTC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261202@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:🌫️ 6°/0° · pioggia 0%
-DESCRIPTION:Nebbia\nMassima: 6°C\nMinima: 0°C\nRischio pioggia: 0%\nPreci
- pitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 09:58 UT
- C
+SUMMARY:⛅ 6°/-1° · pioggia 0%
+DESCRIPTION:Parzialmente nuvoloso\nMassima: 6°C\nMinima: -1°C\nRischio pi
+ oggia: 0%\nPrecipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornat
+ o 28/11 18:07 UTC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261203@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:🌫️ 1°/-1° · pioggia 0%
-DESCRIPTION:Nebbia\nMassima: 1°C\nMinima: -1°C\nRischio pioggia: 0%\nPrec
- ipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 09:58 U
- TC
+SUMMARY:🌫️ 6°/0° · pioggia 3%
+DESCRIPTION:Nebbia\nMassima: 6°C\nMinima: 0°C\nRischio pioggia: 3%\nPreci
+ pitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 18:07 UT
+ C
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261204@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:🌫️ 2°/-2° · pioggia 0%
-DESCRIPTION:Nebbia\nMassima: 2°C\nMinima: -2°C\nRischio pioggia: 0%\nPrec
- ipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 09:58 U
+SUMMARY:🌫️ 5°/-2° · pioggia 0%
+DESCRIPTION:Nebbia\nMassima: 5°C\nMinima: -2°C\nRischio pioggia: 0%\nPrec
+ ipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 18:07 U
  TC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261205@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:🌫️ 7°/-2° · pioggia 0%
-DESCRIPTION:Nebbia\nMassima: 7°C\nMinima: -2°C\nRischio pioggia: 0%\nPrec
- ipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 09:58 U
- TC
+SUMMARY:🌫️ 7°/0° · pioggia 2%
+DESCRIPTION:Nebbia\nMassima: 7°C\nMinima: 0°C\nRischio pioggia: 2%\nPreci
+ pitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 18:07 UT
+ C
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261206@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:☁️ 6°/-2° · pioggia 1%
-DESCRIPTION:Coperto\nMassima: 6°C\nMinima: -2°C\nRischio pioggia: 1%\nPre
- cipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 09:58 
+SUMMARY:☁️ 6°/-2° · pioggia 2%
+DESCRIPTION:Coperto\nMassima: 6°C\nMinima: -2°C\nRischio pioggia: 2%\nPre
+ cipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 18:07 
  UTC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261207@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:☁️ 6°/-2° · pioggia 4%
-DESCRIPTION:Coperto\nMassima: 6°C\nMinima: -2°C\nRischio pioggia: 4%\nPre
- cipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 09:58 
+SUMMARY:☁️ 6°/-2° · pioggia 0%
+DESCRIPTION:Coperto\nMassima: 6°C\nMinima: -2°C\nRischio pioggia: 0%\nPre
+ cipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 18:07 
  UTC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261208@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:☁️ 7°/0° · pioggia 12%
-DESCRIPTION:Coperto\nMassima: 7°C\nMinima: 0°C\nRischio pioggia: 12%\nPre
- cipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 09:58 
+SUMMARY:☁️ 7°/0° · pioggia 11%
+DESCRIPTION:Coperto\nMassima: 7°C\nMinima: 0°C\nRischio pioggia: 11%\nPre
+ cipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 18:07 
  UTC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261209@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:⛅ 11°/-1° · pioggia 16%
+SUMMARY:⛅ 11°/-1° · pioggia 15%
 DESCRIPTION:Parzialmente nuvoloso\nMassima: 11°C\nMinima: -1°C\nRischio p
- ioggia: 16%\nPrecipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiorn
- ato 28/11 09:58 UTC
+ ioggia: 15%\nPrecipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiorn
+ ato 28/11 18:07 UTC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261210@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:☀️ 8°/1° · pioggia 16%
 DESCRIPTION:Sereno\nMassima: 8°C\nMinima: 1°C\nRischio pioggia: 16%\nPrec
- ipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 09:58 U
+ ipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 18:07 U
  TC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meteo-milano-20261211@meteo-ics
-DTSTAMP:20261128T095823Z
+DTSTAMP:20261128T180755Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:☀️ 5°/-2° · pioggia 12%
-DESCRIPTION:Sereno\nMassima: 5°C\nMinima: -2°C\nRischio pioggia: 12%\nPre
- cipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 09:58 
+SUMMARY:☀️ 5°/-2° · pioggia 14%
+DESCRIPTION:Sereno\nMassima: 5°C\nMinima: -2°C\nRischio pioggia: 14%\nPre
+ cipitazioni previste: 0.0 mm\nFonte: Open-Meteo · aggiornato 28/11 18:07 
  UTC
 TRANSP:TRANSPARENT
 END:VEVENT
